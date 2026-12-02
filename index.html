@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WEB Development project</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <script src="script.js"></script>
+
+  <!-- ================= HEADER ================= -->
+  <header>
+    <div class="header-container">
+
+      <h1>My Portfolio</h1>
+
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <a href="#multimedia">Multimedia</a>
+        <a href="#timetable">Timetable</a>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- ================= HOME ================= -->
+    <section id="home" class="home-section">
+
+      <h2>Home</h2>
+
+      <h2>Hi, I'm Ayush Kumar Pandey</h2>
+
+      <h3>WEB Development foundation</h3>
+
+      <p>
+        I love building simple and useful web applications using HTML,
+        CSS, JavaScript, React and Node.js. This is a small portfolio
+        website to show my work and how to contact me.
+      </p>
+
+      <figure>
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSXkyfwZiikSabFmHY24CYgkty0g4kl9Q_Bza6uq3O7g&s=10"
+          alt="beautiful image">
+        <br>
+        <hr>
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeIo1jfFiPquZfmfstUY1V5B8zX41jh5gI7wiZf5JQwQ&s=10"
+          alt="website image">
+        <figcaption>Beautiful Nature View</figcaption>
+      </figure>
+
+    </section>
+
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="projects" class="projects-section">
+
+      <h2>Projects</h2>
+
+      <p>Here are some of my sample projects.</p>
+
+      <ol>
+        <li>
+          <strong>E-commerce Website</strong> -
+          A simple e-commerce website to buy products.
+        </li>
+
+        <li>
+          <strong>Weather App</strong> -
+          A weather application using a public API to get
+          real-time weather data.
+        </li>
+
+        <li>
+          <strong>Task Manager</strong> -
+          A simple task manager to add, delete and mark tasks
+          as complete.
+        </li>
+      </ol>
+
+    </section>
+
+
+    <!-- ================= SKILLS ================= -->
+    <section id="skills" class="skills-section">
+
+      <h2>My Skills</h2>
+
+      <p>Here are the technologies I work with:</p>
+
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>React</li>
+        <li>Node.js</li>
+        <li>MongoDB</li>
+      </ul>
+
+    </section>
+
+
+    <!-- ================= ABOUT ================= -->
+    <section id="about" class="about-section">
+
+      <h2>About Me</h2>
+
+      <p>
+        I am a passionate developer who enjoys learning new
+        technologies and solving real world problems.
+      </p>
+
+      <p>Following are some key details about me:</p>
+
+      <dl>
+        <dt>Name:-</dt>
+        <br><br>
+        <dd>Ayush Kumar Pandey</dd>
+
+        <dt>Role:-</dt>
+        <br><br>
+        <dd>Web Developer</dd>
+
+        <dt>Education:-</dt>
+        <br><br>
+        <dd>B.Tech in Computer Science (AI &amp; ML)</dd>
+
+        <dt>Interests:-</dt>
+        <br><br>
+        <dd>Web Development, Reading, Travelling</dd>
+
+        <dt>Goal:-</dt>
+        <br><br>
+        <dd>To build useful and user friendly web applications</dd>
+      </dl>
+
+    </section>
+
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="contact-section">
+
+      <h2>Contact Me</h2>
+
+      <p>Fill out the form below to get in touch.</p>
+
+      <form>
+
+        <div class="form-row">
+          <label for="name">
+            Full Name <span>*</span>
+          </label>
+
+          <input type="text" id="name" name="name" value="Ayush Kumar Pandey" placeholder="Enter your full name" required>
+        </div>
+
+
+        <div class="form-row">
+          <label for="email">
+            Email Address <span>*</span>
+          </label>
+
+          <input type="email" id="email" name="email" value="ayushpandeykma@gmail.com" placeholder="you@example.com" required>
+        </div>
+
+
+        <div class="form-row">
+          <label for="phone">
+            Phone Number
+          </label>
+
+          <input type="tel" id="phone" name="phone" placeholder="1234567890">
+        </div>
+
+
+        <div class="form-row">
+          <label for="dob">
+            Date of Birth
+          </label>
+
+          <input type="date" id="dob" name="dob">
+        </div>
+
+
+        <div class="form-row">
+          <label>Gender</label>
+
+          <div class="options">
+            <label>
+              <input type="radio" name="gender" value="male" checked>
+              Male
+            </label>
+
+            <label>
+              <input type="radio" name="gender" value="female">
+              Female
+            </label>
+
+            <label>
+              <input type="radio" name="gender" value="other">
+              Other
+            </label>
+          </div>
+        </div>
+
+
+        <div class="form-row">
+          <label>Preferred Contact</label>
+
+          <div class="options">
+            <label>
+              <input type="checkbox" name="contact" value="email">
+              Email
+            </label>
+
+            <label>
+              <input type="checkbox" name="contact" value="phone">
+              Phone
+            </label>
+
+            <label>
+              <input type="checkbox" name="contact" value="both">
+              Both
+            </label>
+          </div>
+        </div>
+
+
+        <div class="form-row">
+          <label for="subject">
+            Subject <span>*</span>
+          </label>
+
+          <select id="subject" name="subject" required>
+
+            <option value="">
+              -- Select Subject --
+            </option>
+
+            <option value="project">
+              Project
+            </option>
+
+            <option value="internship">
+              Internship
+            </option>
+
+            <option value="feedback">
+              Feedback
+            </option>
+
+            <option value="other">
+              Other
+            </option>
+
+          </select>
+        </div>
+
+
+        <div class="form-row">
+          <label for="message">
+            Your Message <span>*</span>
+          </label>
+
+          <textarea id="message" name="message" placeholder="Write your message..." required></textarea>
+        </div>
+
+
+        <button type="submit">Send Message</button>
+
+      </form>
+
+    </section>
+
+    <h3>EMPLOYEE DETAILS FORM</h3>
+    <form id="employee-form">
+      <div class="field">
+        <label for="employee-id">Employee ID</label><span class="colon">:</span>
+        <input id="employee-id" name="employee-id" type="text" placeholder="Enter Employee ID" required>
+      </div>
+      <div class="field">
+        <label for="full-name">Full Name</label><span class="colon">:</span>
+        <input id="full-name" name="full-name" type="text" value="Ayush Kumar Pandey" placeholder="Enter Full Name" required>
+      </div>
+      <div class="field">
+        <span class="field-title">Gender</span><span class="colon">:</span>
+        <div class="inline-options" role="radiogroup" aria-label="Gender">
+          <label><input type="radio" name="gender" value="Male" checked required> Male</label>
+          <label><input type="radio" name="gender" value="Female"> Female</label>
+          <label><input type="radio" name="gender" value="Other"> Other</label>
+        </div>
+      </div>
+      <div class="field">
+        <label for="dob">Date of Birth</label><span class="colon">:</span>
+        <input id="dob" name="dob" type="date" required>
+      </div>
+      <div class="field">
+        <label for="email">Email Address</label><span class="colon">:</span>
+        <input id="email" name="email" type="email" value="ayushpandeykma@gmail.com" placeholder="Enter Email Address" required>
+      </div>
+      <div class="field">
+        <label for="phone">Phone Number</label><span class="colon">:</span>
+        <input id="phone" name="phone" type="tel" placeholder="Enter Phone Number" required>
+      </div>
+      <div class="field">
+        <label for="department">Department</label><span class="colon">:</span>
+        <select id="department" name="department" required>
+          <option value="" selected disabled>-- Select Department --</option>
+          <option>Human Resources</option>
+          <option>Finance</option>
+          <option>Information Technology</option>
+          <option>Marketing</option>
+          <option>Operations</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="designation">Designation</label><span class="colon">:</span>
+        <input id="designation" name="designation" type="text" placeholder="Enter Designation" required>
+      </div>
+      <div class="field">
+        <label for="salary">Salary</label><span class="colon">:</span>
+        <input id="salary" name="salary" type="number" min="0" placeholder="Enter Salary" required>
+      </div>
+      <div class="field">
+        <span class="field-title">Address</span><span class="colon">:</span>
+        <div class="address-fields">
+          <input name="address-line-1" type="text" placeholder="Enter Address Line 1" required>
+          <input name="address-line-2" type="text" placeholder="Enter Address Line 2">
+        </div>
+      </div>
+      <div class="field skills">
+        <span class="field-title">Skills</span><span class="colon">:</span>
+        <div class="skill-options">
+          <label><input type="checkbox" name="skills" value="HTML"> HTML</label>
+          <label><input type="checkbox" name="skills" value="CSS"> CSS</label>
+          <label><input type="checkbox" name="skills" value="JavaScript"> JavaScript</label>
+          <label><input type="checkbox" name="skills" value="Python"> Python</label>
+          <label><input type="checkbox" name="skills" value="Java"> Java</label>
+          <label><input type="checkbox" name="skills" value="C++"> C++</label>
+        </div>
+      </div>
+      <div class="field">
+        <label for="comments">Comments</label><span class="colon">:</span>
+        <textarea id="comments" name="comments" placeholder="Enter Comments"></textarea>
+      </div>
+      <div class="actions">
+        <button type="submit">Submit</button>
+        <br><br>
+        <button type="reset">Reset</button>
+      </div>
+      <p class="notice" id="notice" role="status">Employee details submitted successfully.</p>
+    </form>
+    <script>
+      const form = document.querySelector('#employee-form');
+      const notice = document.querySelector('#notice');
+      form.addEventListener('submit', (event) => {
+        event.preventDefault();
+        notice.classList.add('show');
+      });
+      form.addEventListener('reset', () => notice.classList.remove('show'));
+    </script>
+    <!-- ================= MULTIMEDIA ================= -->
+    <section id="multimedia" class="multimedia-section">
+
+      <h2>Multimedia Web Page</h2>
+
+      <p>
+        This section shows the use of video, audio and iframe
+        in HTML using semantic elements.
+      </p>
+
+
+      <h3>Video Example</h3>
+
+      <video controls width="400">
+        <source src="video.mp4" type="video/mp4">
+        Your browser does not support the video element.
+      </video>
+
+
+      <h3>Audio Example</h3>
+
+      <audio controls>
+        <source src="audio.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+
+
+      <h3>Location (Google Maps)</h3>
+
+      <iframe src="https://www.google.com/maps?q=New+Delhi&output=embed" width="100%" height="300" style="border:0;"
+        loading="lazy" allowfullscreen>
+      </iframe>
+      <br>
+
+      <iframe width="500" height="300" src="https://www.wikipedia.org/"></iframe>
+      <br>
+
+    </section>
+
+
+    <!-- ================= TIMETABLE ================= -->
+    <section id="timetable" class="timetable-section">
+
+      <h2>Class Timetable</h2>
+
+      <p>Department of Computer Science (Semester 1)</p>
+
+      <table>
+
+        <thead>
+          <tr>
+            <th>Day / Time</th>
+            <th>9:00 - 10:00</th>
+            <th>10:00 - 11:00</th>
+            <th>11:00 - 12:00</th>
+            <th>12:00 - 1:00</th>
+            <th>2:00 - 3:00</th>
+            <th>3:00 - 4:00</th>
+          </tr>
+        </thead>
+
+
+        <tbody>
+
+          <tr>
+            <th>Monday</th>
+            <td>HTML</td>
+            <td>CSS</td>
+            <td>JavaScript</td>
+            <td rowspan="5">Lunch<br>Break</td>
+            <td>Python</td>
+            <td>DBMS</td>
+          </tr>
+
+          <tr>
+            <th>Tuesday</th>
+            <td>React</td>
+            <td>Node.js</td>
+            <td>Express.js</td>
+            <td>SQL</td>
+            <td>Project</td>
+          </tr>
+
+          <tr>
+            <th>Wednesday</th>
+            <td>DSA</td>
+            <td>OOPs</td>
+            <td>Web Design</td>
+            <td>Cloud Computing</td>
+            <td>Lab</td>
+          </tr>
+
+          <tr>
+            <th>Thursday</th>
+            <td>Computer Networks</td>
+            <td>Operating System</td>
+            <td>Database</td>
+            <td>HTML Lab</td>
+            <td>CSS Lab</td>
+          </tr>
+
+          <tr>
+            <th>Friday</th>
+            <td colspan="3">Project Work</td>
+            <td>Seminar</td>
+            <td>Review</td>
+          </tr>
+
+          <tr>
+            <th>Saturday</th>
+            <td colspan="6">No Classes (Self Study)</td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </section>
+
+  </main>
+
+
+
+  <!-- ================= CSS TYPOGRAPHY AND CASCADE ================= -->
+
+  <section class="extra-typography">
+    <h2>CSS Typography and Cascade</h2>
+
+    <h3>Welcome to My Website</h3>
+
+    <p class="extra-text">
+      CSS Typography is used to style text, fonts, spacing,
+      alignment and appearance of content.
+    </p>
+
+    <p class="extra-uppercase">
+      This is an uppercase text example.
+    </p>
+
+    <p class="extra-shadow">
+      This is a text shadow example.
+    </p>
+  </section>
+
+
+  <!-- ================= CSS DISPLAY AND POSITIONING ================= -->
+
+  <section class="extra-display">
+    <h2>CSS Display and Positioning</h2>
+
+    <div class="display-block">Block Element</div>
+
+    <span class="display-inline">Inline Element 1</span>
+    <span class="display-inline">Inline Element 2</span>
+
+    <div class="display-inline-block">
+      Inline Block Element
+    </div>
+
+    <div class="position-container">
+      <div class="position-relative">
+        Relative Position
+      </div>
+
+      <div class="position-sticky">
+        Sticky Position
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================= FLEXBOX LAYOUT ================= -->
+
+  <section class="extra-flex">
+    <h2>CSS Flexbox Layout</h2>
+
+    <p>Flexbox is used to arrange items in rows or columns.</p>
+
+    <div class="flex-container">
+      <div class="flex-item">Item 1</div>
+      <div class="flex-item">Item 2</div>
+      <div class="flex-item">Item 3</div>
+      <div class="flex-item">Item 4</div>
+    </div>
+  </section>
+
+
+  <!-- ================= CSS GRID ================= -->
+
+  <section class="extra-grid">
+    <h2>CSS Grid Layout</h2>
+
+    <p>Grid is used to create rows and columns.</p>
+
+    <div class="grid-container">
+      <div class="grid-item">Grid 1</div>
+      <div class="grid-item">Grid 2</div>
+      <div class="grid-item">Grid 3</div>
+      <div class="grid-item">Grid 4</div>
+      <div class="grid-item">Grid 5</div>
+      <div class="grid-item">Grid 6</div>
+    </div>
+  </section>
+
+
+  <!-- ================= ADVANCED CSS ================= -->
+
+  <section class="extra-advanced">
+    <h2>Advanced CSS</h2>
+
+    <div class="advanced-card">
+      <h3>Advanced CSS Card</h3>
+
+      <p>
+        CSS provides gradients, shadows, transitions,
+        animations and hover effects.
+      </p>
+
+      <button type="button" class="advanced-button">
+        Explore More
+      </button>
+    </div>
+  </section>
+
+
+
+  <!-- JAVASCRIPT DEMO SECTION -->
+  <section id="javascript-demo">
+    <h2>JavaScript Learning & Practice</h2>
+
+    <!-- DOM Fundamentals -->
